@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I'm a pre-university student with a background in Math Olympiad interested in machine learning and artificial intelligence.
+
 <!--
 **yxpeh2006-sys/yxpeh2006-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
